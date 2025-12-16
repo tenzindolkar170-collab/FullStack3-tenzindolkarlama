@@ -1,0 +1,133 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background: #eef1f6;
+  padding: 20px;
+}
+
+/* Navigation Bar */
+nav {
+  background: linear-gradient(135deg, #4c6ef5, #556cd6);
+  color: #fff;
+  padding: 25px;
+  text-align: center;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+/* Headings */
+h2, h3 {
+  color: #333;
+  margin: 20px 0 10px;
+  font-weight: 500;
+}
+
+/* Add Movie Form */
+#add-movie-form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  max-width: 420px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  border: 1px solid #e5e7eb;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cdd3dd;
+  border-radius: 8px;
+  background: #f8fafc;
+  transition: 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #4c6ef5;
+  outline: none;
+  background: #fff;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  background: #4c6ef5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #364fc7;
+}
+
+.movie-item button {
+  padding: 8px 14px;
+  margin-right: 6px;
+  border-radius: 6px;
+}
+
+/* Search Input */
+#search-input {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px;
+  border: 1px solid #cdd3dd;
+  border-radius: 8px;
+  background: #f8fafc;
+  margin-bottom: 18px;
+  transition: 0.2s;
+}
+
+#search-input:focus {
+  border-color: #4c6ef5;
+  background: #fff;
+}
+
+/* Movie List Grid */
+#movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+/* Movie Card */
+.movie-item {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  border: 1px solid #e5e7eb;
+}
+
+.movie-item p {
+  margin-bottom: 10px;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* Divider */
+hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #d0d7e1;
+}
